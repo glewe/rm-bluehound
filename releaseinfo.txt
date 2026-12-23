@@ -1,0 +1,20 @@
+;==============================================================================
+; Rainmeter Bluehound
+; 
+; @category Rainmeter
+; @package: Bluehound
+; @version: 0.0.1
+; @date: 2026-12-23
+; @author George Lewe <george@lewe.com>
+; @copyright 2026 by George Lewe
+; @link https://www.lewe.com
+; @license https://creativecommons.org/licenses/by-nc-sa/3.0/
+;
+
+------------------------------------------------------------------------------
+[0.0.1]
+
+DATE
+2026-12-23
+
+Development release
