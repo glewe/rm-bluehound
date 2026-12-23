@@ -1,4 +1,4 @@
-![rainmeter-128.png](https://github.com/glewe/rm-bluehound/blob/master/src/%40Resources/Images/rainmeter-128.png)
+![rainmeter-128.png](https://github.com/glewe/rm-bluehound/blob/main/src/@Resources/Images/rainmeter-128.png)
 # Rainmeter Bluehound</h1>
 [![INI](https://img.shields.io/badge/Language-INI-informational.svg)](https://en.wikipedia.org/wiki/INI_file)
 [![Support](https://img.shields.io/badge/Supported-yes-009900.svg)](https://github.com/glewe/rm-grayhound/issues)
