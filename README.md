@@ -15,7 +15,7 @@ It is a full screen, blueish skin suite for [Rainmeter](https://www.rainmeter.ne
 | Screen | Skin folder | Layout | Status |
 |---|---|---|---|
 | 3840 x 1600 | `src/Bluehound 3840x1600` | `Layouts/Bluehound 3840x1600` | available |
-| 2560 x 1440 | | | planned |
+| 2560 x 1440 | `src/Bluehound 2560x1440` | `Layouts/Bluehound 2560x1440` | in testing |
 | 1920 x 1080 | `src/Bluehound 1920x1080` | `Layouts/Bluehound 1920x1080` | in testing |
 
 ## Installation
@@ -103,7 +103,7 @@ Suite**. Huge thanks and credit go to its author:
 - **spiraloso (DigitalSpiral)** — published the suite on DeviantArt as
   [True Reality - FREE Rainmeter Cinematic Sci-Fi Hud Suite (updated)](https://www.deviantart.com/spiraloso/art/True-Reality---FREE-Rainmeter-Cinematic-Sci-Fi-Hud-Suite-%28updated%29-1422409498),
   where the original author is credited as *Christian Vichi | TRUE REALITY*.
-- **George Lewe (glewe)** — widescreen and 1920 x 1080 adaptations, panel and layout
+- **George Lewe (glewe)** — widescreen, 2560 x 1440 and 1920 x 1080 adaptations, panel and layout
   rebuild, the Fan Monitor and Settings additions, under the suite name "Bluehound".
 - **Font licences** — Michroma and Saira SemiCondensed are bundled under the
   SIL Open Font License; see `src\<skin folder>\@Resources\Licences`.
