@@ -12,11 +12,11 @@ It is a full screen, blueish skin suite for [Rainmeter](https://www.rainmeter.ne
 
 ## Screen sizes
 
-| Screen | Skin folder | Layout | Status |
-|---|---|---|---|
-| 3840 x 1600 | `src/Bluehound 3840x1600` | `Layouts/Bluehound 3840x1600` | available |
-| 2560 x 1440 | `src/Bluehound 2560x1440` | `Layouts/Bluehound 2560x1440` | in testing |
-| 1920 x 1080 | `src/Bluehound 1920x1080` | `Layouts/Bluehound 1920x1080` | in testing |
+| Screen | Skin folder | Layout |
+|---|---|---|
+| 3840 x 1600 | `src/Bluehound 3840x1600` | `Layouts/Bluehound 3840x1600` |
+| 2560 x 1440 | `src/Bluehound 2560x1440` | `Layouts/Bluehound 2560x1440` |
+| 1920 x 1080 | `src/Bluehound 1920x1080` | `Layouts/Bluehound 1920x1080` |
 
 ## Installation
 
