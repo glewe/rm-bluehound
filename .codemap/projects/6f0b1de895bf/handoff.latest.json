@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T20:16:28.6560589+01:00",
+  "root": "d:\\Dev\\Rainmeter Skins\\rm-bluehound",
+  "branch": "main",
+  "base_ref": "main",
+  "prefix": {
+    "file_count": 105,
+    "hubs": []
+  },
+  "delta": {
+    "changed": [],
+    "risk_files": [],
+    "recent_events": [],
+    "next_steps": [],
+    "open_questions": [
+      "No changed files detected vs main. Confirm the base ref and branch state.",
+      "Dependency graph context was unavailable; risk files may be incomplete.",
+      "No recent timeline events matched the lookback window."
+    ]
+  },
+  "prefix_hash": "8620c976adb3c7d7041deb70203047cab18a5d96b2a92141905a0db31f8f6f1d",
+  "delta_hash": "91142ebbbe4ae63645c4eae73c777a29ad26659514ef0b453512aaafaf6a49d6",
+  "combined_hash": "be6b2b3a04f3fd1f36570a8400217fa05d7be439f061ab7edb61ee954251e838",
+  "metrics": {
+    "prefix_bytes": 28,
+    "delta_bytes": 291,
+    "total_bytes": 319,
+    "unchanged_bytes": 0,
+    "reuse_ratio": 0,
+    "prefix_reused": false,
+    "delta_reused": false
+  },
+  "agent_history": [
+    {
+      "agent_id": "claude-code",
+      "started_at": "2026-12-24T20:16:28.6560589+01:00",
+      "ended_at": "2026-12-24T20:16:28.6560589+01:00"
+    }
+  ],
+  "changed_files": [],
+  "risk_files": [],
+  "recent_events": [],
+  "next_steps": [],
+  "open_questions": [
+    "No changed files detected vs main. Confirm the base ref and branch state.",
+    "Dependency graph context was unavailable; risk files may be incomplete.",
+    "No recent timeline events matched the lookback window."
+  ]
+}

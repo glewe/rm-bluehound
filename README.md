@@ -20,11 +20,21 @@ It is a full screen, blueish skin suite for [Rainmeter](https://www.rainmeter.ne
 
 ## Installation
 
+There are two ways to install Bluehound: with the `.rmskin` package or by copying the folders manually.
+
+### Option 1: `.rmskin` package
+
+1. Get `Bluehound_1.0.0.rmskin` from the `rmskin\` folder.
+2. Double-click the file and click **Install** in the Rainmeter Skin Installer. This installs the skins and layouts for all three screen sizes and needs Rainmeter 4.5 or later.
+3. Load the **Bluehound** layout for your screen size in Rainmeter under **Manage > Layouts**. No layout is loaded automatically.
+
+If you upgrade an existing installation this way, the installer keeps your settings in `@Resources\Settings.inc`.
+
+### Option 2: Manual installation
+
 1. Copy the folder for your screen size from `src\` into your Rainmeter skins folder, keeping its name, for example `%USERPROFILE%\Documents\Rainmeter\Skins\Bluehound 3840x1600\`.
 2. Copy the folder of the same name from `Layouts\` to `%APPDATA%\Rainmeter\Layouts\`.
 3. Load that **Bluehound** layout in Rainmeter under **Manage > Layouts**, or activate `Header\Header.ini` and use **Deploy command layout** from its context menu.
-
-No `.rmskin` package has been built yet.
 
 ## Configuration
 

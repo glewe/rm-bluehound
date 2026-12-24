@@ -17,7 +17,7 @@ DATE
 FEATURES
 1. Add 1920x1080 version of the suite
 2. Add 2560x1440 version of the suite
-3. Add 2560x1440 version of the suite
+3. Add 3840x1600 version of the suite
 4. Add Fans skin (based on HWiNFO)
 5. Renamed this suite to "Bluehound" for distinguishing reasons
 

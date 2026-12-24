@@ -1,9 +1,9 @@
 {
   "root": "D:\\Dev\\Rainmeter Skins\\rm-bluehound",
   "canonical_root": "D:\\Dev\\Rainmeter Skins\\rm-bluehound",
-  "daemon_instance": "2c3b70594c3e0b597f97264b364b4ce8",
+  "daemon_instance": "a244d65ada71b84a5336ea1cbfb39809",
   "generation": 1,
-  "updated_at": "2026-12-24T18:56:51.0629299+01:00",
+  "updated_at": "2026-12-24T20:13:41.3333381+01:00",
   "file_count": 339,
   "configured_file_count": 105,
   "hubs": null,
@@ -45,6 +45,6 @@
     "filter_fingerprint": "78b6167c136cb116660261edd02a97371bbbd7f2dc098b673c1f8fdc00dcda2f",
     "inventory_fingerprint": "d61513a1327b7e0852cb1eb1cdb3d2a0dc23c4501ef9e2ed468661efb93fbef1",
     "builder_revision": "filegraph-v2",
-    "completed_at": "2026-12-24T18:56:50.9689973+01:00"
+    "completed_at": "2026-12-24T20:13:41.2161399+01:00"
   }
 }
