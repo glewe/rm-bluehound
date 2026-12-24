@@ -2,14 +2,34 @@
 ; Rainmeter Bluehound
 ; 
 ; @category Rainmeter
-; @package: Bluehound
-; @version: 0.0.1
-; @date: 2026-12-23
+; @package: Bluehound (based on TRUE REALITY // CINEMATIC HUD by Christian Vichi)
+; @version: 1.0.0
+; @date: 2026-12-24
 ; @author George Lewe <george@lewe.com>
-; @copyright 2026 by George Lewe
-; @link https://www.lewe.com
-; @license https://creativecommons.org/licenses/by-nc-sa/3.0/
 ;
+
+------------------------------------------------------------------------------
+[1.0.0]
+
+DATE
+2026-12-24
+
+FEATURES
+1. Add 1920x1080 version of the suite
+2. Add 2560x1440 version of the suite
+3. Add 2560x1440 version of the suite
+4. Add Fans skin (based on HWiNFO)
+5. Renamed this suite to "Bluehound" for distinguishing reasons
+
+IMPROVEMENTS
+1. Add area background color to history lines on Analysis skin
+2. Changed memory lines on panel_diag.png
+3. Add screen heading feature to Navigation skin
+4. Add Recycle Bin summary with threshold colors to Header skin
+5. Add Settings skin, open from the Header control and every module context menu
+
+BUGFIXES
+1. Add Fans skin to module registry in Identity skin
 
 ------------------------------------------------------------------------------
 [0.0.1]
@@ -17,4 +37,4 @@
 DATE
 2026-12-23
 
-Development release
+Development release based on TRUE REALITY // CINEMATIC HUD by Christian Vichi
