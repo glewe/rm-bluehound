@@ -1,0 +1,19 @@
+{
+  "only": [
+    "ini",
+    "lua",
+    "inc",
+    "ps1"
+  ],
+  "exclude": [
+    ".png",
+    ".ttf"
+  ],
+  "mode": "auto",
+  "budgets": {},
+  "routing": {
+    "retrieval": {}
+  },
+  "drift": {},
+  "guidance": {}
+}

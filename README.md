@@ -4,7 +4,7 @@
 [![Support](https://img.shields.io/badge/Supported-yes-009900.svg)](https://github.com/glewe/rm-grayhound/issues)
 
 ## Introduction
-**Bluehound** is based on the **TRUE REALITY // Cinematic HUD** suite by **Christian Vichi**. I added the full screen layouts and additional features, and decided to give the suite a new name that correlates to my [Grayhound](https://github.com/glewe/rm-grayhound) skin.
+**Bluehound** is based on the **TRUE REALITY // Cinematic HUD** suite by **Christian Vichi**. I added three full screen layouts and additional features, and decided to give the suite a shorter name that also correlates to my [Grayhound](https://github.com/glewe/rm-grayhound) skin.
 
 It is a full screen, blueish skin suite for [Rainmeter](https://www.rainmeter.net/), a metering software for Windows, in the style of technical screens in science fiction films: an animated reactor core, live telemetry, diagnostics, media controls, navigation, event log and system identity panels.
 
