@@ -5,7 +5,7 @@
   "next_steps": [],
   "open_questions": [
     "No changed files detected vs main. Confirm the base ref and branch state.",
-    "Dependency graph context was unavailable; risk files may be incomplete.",
-    "No recent timeline events matched the lookback window."
+    "Live watch state was unavailable; timeline may be incomplete.",
+    "Dependency graph context was unavailable; risk files may be incomplete."
   ]
 }
