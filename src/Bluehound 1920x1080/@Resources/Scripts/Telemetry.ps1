@@ -30,7 +30,6 @@ $smi = (Get-Command nvidia-smi -ErrorAction SilentlyContinue).Source
 
 $lastCheck = [DateTime]::MinValue
 $gpuLine = @('', '', '', '', '', '', '', '')
-$gpuTick = 0
 
 while ($true) {
   # ------------------------------------------------ lifecycle
@@ -65,13 +64,10 @@ while ($true) {
   # ------------------------------------------------ kernel statistics
   $sys = Get-CimInstance Win32_PerfFormattedData_PerfOS_System
 
-  # ------------------------------------------------ NVIDIA (every 2nd pass)
+  # ------------------------------------------------ NVIDIA
   if ($Gpu -eq 1 -and $smi) {
-    if ($gpuTick % 2 -eq 0) {
-      $r = & $smi --query-gpu=name,temperature.gpu,utilization.gpu,power.draw,clocks.gr,memory.used,memory.total,pstate --format=csv,noheader,nounits 2>$null
-      if ($r) { $gpuLine = @(($r | Select-Object -First 1).Split(',') | ForEach-Object { $_.Trim() }) }
-    }
-    $gpuTick++
+    $r = & $smi --query-gpu=name,temperature.gpu,utilization.gpu,power.draw,clocks.gr,memory.used,memory.total,pstate --format=csv,noheader,nounits 2>$null
+    if ($r) { $gpuLine = @(($r | Select-Object -First 1).Split(',') | ForEach-Object { $_.Trim() }) }
   }
   $gname = if ($gpuLine[0]) { $gpuLine[0] } elseif ($vc.Count) { $vc[-1] } else { 'GPU' }
   $ig = ($vc | Where-Object { $_ -ne $gname } | Select-Object -First 1)
